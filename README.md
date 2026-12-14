@@ -47,14 +47,15 @@ Currently exploring : **Secure Enterprise AI Systems, Builidng LLMs from scratch
 
 
 <p>
+  <a href="https://www.credly.com/badges/22374b31-bdd3-44f3-8291-d1b9882bfa70/public_url">
+    <img src="https://images.credly.com/images/52c6e5ac-9516-4944-a4df-e31b23c9bbf2/blob" alt="AWS Certified Generative AI Developer Professional" height="125" />
+  </a>
   <img src="https://github.com/user-attachments/assets/1cc3b230-b1c7-49da-a646-f234fa74037f" alt="Additional certification badge" height="125" />
   <img src="https://github.com/user-attachments/assets/a89c0b52-3094-450d-8237-81a779c69135" alt="Additional certification badge" height="125" />
   <img src="https://templates.images.credential.net/17613129875092573230567689119660.png" alt="Credential certificate image" width="95" />
   <img src="https://templates.images.credential.net/17613128948123067507712718351377.png" alt="Credential certificate image" width="95" />
   <img src="https://github.com/user-attachments/assets/3d876cbf-5329-4df6-908a-b978439887c4" alt="Databricks certification badge" height="135" />
   <img src="https://github.com/user-attachments/assets/c43ec8ef-4a6d-4b08-ae35-81ee5e41b383" alt="AWS Cloud Practitioner badge" height="125" />
-
-
 </p>
 
 
